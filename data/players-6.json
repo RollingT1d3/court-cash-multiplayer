@@ -1,0 +1,206 @@
+[
+  {
+    "id": "p310",
+    "name": "Mikey Crown",
+    "positions": [
+      "PG"
+    ],
+    "heightInches": 75,
+    "archetype": "2-Way Playmaker",
+    "overall": 82,
+    "weight": 0,
+    "image": "/images/p310.webp",
+    "stats": {
+      "layup": 65,
+      "dunk": 0,
+      "post": 30,
+      "ft": 70,
+      "mid": 70,
+      "three": 75,
+      "fades": 70,
+      "passing": 90,
+      "dribbling": 90,
+      "paintDef": 85,
+      "perimeterDef": 85,
+      "block": 50,
+      "steal": 90,
+      "rebound": 45,
+      "strength": 75,
+      "speed": 80,
+      "iq": 85,
+      "teamwork": 95,
+      "stamina": 90
+    },
+    "courtPortrait": {
+      "crop": {
+        "centerX": 0.48,
+        "top": 0,
+        "width": 0.52
+      }
+    }
+  },
+  {
+    "id": "p311",
+    "name": "Dillon Harp",
+    "positions": [
+      "C",
+      "PF"
+    ],
+    "heightInches": 83,
+    "archetype": "2-Way Stretch Big",
+    "overall": 84,
+    "weight": 0,
+    "image": "/images/p311.webp",
+    "stats": {
+      "layup": 70,
+      "dunk": 70,
+      "post": 40,
+      "ft": 65,
+      "mid": 75,
+      "three": 89,
+      "fades": 89,
+      "passing": 79,
+      "dribbling": 59,
+      "paintDef": 88,
+      "perimeterDef": 82,
+      "block": 80,
+      "steal": 40,
+      "rebound": 85,
+      "strength": 85,
+      "speed": 70,
+      "iq": 95,
+      "teamwork": 95,
+      "stamina": 85
+    },
+    "courtPortrait": {
+      "crop": {
+        "centerX": 0.39,
+        "top": 0,
+        "width": 0.48
+      }
+    }
+  },
+  {
+    "id": "p312",
+    "name": "Arthur Amun",
+    "positions": [
+      "SF",
+      "PF"
+    ],
+    "heightInches": 80,
+    "archetype": "2-Way Slasher",
+    "overall": 82,
+    "weight": 0,
+    "image": "/images/p312.webp",
+    "stats": {
+      "layup": 85,
+      "dunk": 85,
+      "post": 70,
+      "ft": 90,
+      "mid": 75,
+      "three": 71,
+      "fades": 40,
+      "passing": 75,
+      "dribbling": 70,
+      "paintDef": 80,
+      "perimeterDef": 85,
+      "block": 85,
+      "steal": 80,
+      "rebound": 80,
+      "strength": 75,
+      "speed": 80,
+      "iq": 79,
+      "teamwork": 89,
+      "stamina": 89
+    },
+    "courtPortrait": {
+      "crop": {
+        "centerX": 0.32,
+        "top": 0,
+        "width": 0.32
+      }
+    }
+  },
+  {
+    "id": "p313",
+    "name": "De’Arron Bear",
+    "positions": [
+      "SG",
+      "SF"
+    ],
+    "heightInches": 76,
+    "archetype": "2-Way Mid-Range Master",
+    "overall": 77,
+    "weight": 0,
+    "image": "/images/p313.webp",
+    "stats": {
+      "layup": 71,
+      "dunk": 0,
+      "post": 35,
+      "ft": 75,
+      "mid": 89,
+      "three": 75,
+      "fades": 40,
+      "passing": 78,
+      "dribbling": 68,
+      "paintDef": 75,
+      "perimeterDef": 80,
+      "block": 65,
+      "steal": 80,
+      "rebound": 80,
+      "strength": 59,
+      "speed": 80,
+      "iq": 50,
+      "teamwork": 90,
+      "stamina": 90
+    },
+    "courtPortrait": {
+      "crop": {
+        "centerX": 0.48,
+        "top": 0,
+        "width": 0.43
+      }
+    }
+  },
+  {
+    "id": "p314",
+    "name": "Flow B-low",
+    "positions": [
+      "PF",
+      "C"
+    ],
+    "heightInches": 82,
+    "archetype": "2-Way Playmaking Shot Creator",
+    "overall": 95,
+    "weight": 0,
+    "image": "/images/p314.webp",
+    "stats": {
+      "layup": 75,
+      "dunk": 75,
+      "post": 40,
+      "ft": 80,
+      "mid": 90,
+      "three": 90,
+      "fades": 90,
+      "passing": 100,
+      "dribbling": 79,
+      "paintDef": 90,
+      "perimeterDef": 80,
+      "block": 90,
+      "steal": 90,
+      "rebound": 99,
+      "strength": 91,
+      "speed": 81,
+      "iq": 99,
+      "teamwork": 99,
+      "stamina": 90
+    },
+    "courtPortrait": {
+      "crop": {
+        "centerX": 0.45,
+        "top": 0,
+        "width": 0.39
+      }
+    }
+  }
+]

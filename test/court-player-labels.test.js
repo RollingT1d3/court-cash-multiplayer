@@ -9,7 +9,7 @@ test('quoted nicknames replace first names on the court, preserving punctuation 
  for(const [name,expected] of [["Payne \"Sleepy\" Pines","Sleepy"],["Hunter “Shotgun” Williams","Shotgun"],["Zade “Big Dukey” Grey","Big Dukey"],["Cason “BANG!” Cooper","BANG!"],["Patrick \"Pimpin' P\" Pattington","Pimpin' P"],["Kontavious “I just shoot” Popper","I just shoot"],["De’Ko Ko’De","De’Ko"],["Good Ol’ Farmer Berry","Good"],["Bald Eagle","Bald"],["Buddy","Buddy"],["First \"\" Last","First"],["First “Incomplete Last","First"],["  First   Last  ","First"]])assert.equal(label(name),expected,name);
 });
 test('every published player gets the correct nickname or first-name label',()=>{
- const players=['data/players.json','data/players-3.json','data/players-4.json','data/players-5.json'].flatMap(p=>JSON.parse(read(p)));
+ const players=['data/players.json','data/players-3.json','data/players-4.json','data/players-5.json','data/players-6.json'].flatMap(p=>JSON.parse(read(p)));
  for(const p of players){
   const expected=p.name.includes('"')?p.name.split('"')[1]:p.name.includes('“')?p.name.split('“')[1].split('”')[0]:p.name.trim().split(/\s+/)[0];
   assert.equal(label(p.name),expected,p.name);

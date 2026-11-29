@@ -37,7 +37,7 @@ For a friend on another computer on the **same home network**, they can open `ht
 
 ## Adding custom players and pictures
 
-Edit `data/players.json` (original 200) or `data/players-3.json` (players #201–268) or `data/players-4.json` (players #269–300) or `data/players-5.json` (players #301–309). The server loads all four into a single roster. Each player object has:
+Edit `data/players.json` (original 200) or `data/players-3.json` (players #201–268) or `data/players-4.json` (players #269–300) or `data/players-5.json` (players #301–309) or `data/players-6.json` (players #310–314). The server loads all five into a single roster. Each player object has:
 
 ```json
 {
@@ -85,7 +85,7 @@ Run `npm test`. Automated integration tests exercise a real two-player game serv
 - `public/index.html`: user interface.
 - `public/style.css`: desktop-first visual styling.
 - `public/app.js`: synchronized client rendering, player stats, wheel, roster drag/click interactions, and animated full-court canvas.
-- `data/players.json`, `data/players-3.json`, `data/players-4.json` and `data/players-5.json`: original and expansion roster, attributes, weights and image references. All 309 players have positive published wheel odds totaling exactly 100%. Batch 4 (players #269–300) has a combined starting weight of 8.00%; Batch 5 (players #301–309) has a combined starting weight of 2.40%. Complete 200-, 217-, 250-, 268- and 300-player probability backups remain importable and add new IDs at zero. Zero-weight roster additions preserve matching previously saved admin odds. A new published default probability set supersedes older saved admin settings; subsequent admin edits persist across restarts on the same published baseline.
+- `data/players.json`, `data/players-3.json`, `data/players-4.json`, `data/players-5.json` and `data/players-6.json`: original and expansion roster, attributes, weights and image references. The roster contains 314 players, with 309 positive published wheel odds totaling exactly 100%. Batch 6 (players #310–314) starts at zero. Batch 4 (players #269–300) has a combined starting weight of 8.00%; Batch 5 (players #301–309) has a combined starting weight of 2.40%. Complete 200-, 217-, 250-, 268-, 300- and 309-player probability backups remain importable and add new IDs at zero. Zero-weight roster additions preserve matching previously saved admin odds. A new published default probability set supersedes older saved admin settings; subsequent admin edits persist across restarts on the same published baseline.
 - `test/game.test.js`: full-match integration test.
 
 ## November 2026 gameplay update (v0.2)
