@@ -203,7 +203,7 @@
     "heightInches": 82,
     "archetype": "Rebounding Rim-Runner",
     "overall": 83,
-    "weight": 0.3,
+    "weight": 0.25,
     "image": "/images/p006.webp",
     "stats": {
       "layup": 85,
@@ -1678,7 +1678,7 @@
     "heightInches": 84,
     "archetype": "Stretch Five",
     "overall": 83,
-    "weight": 0.3,
+    "weight": 0.25,
     "image": "/images/p044.webp",
     "stats": {
       "layup": 75,
@@ -2779,7 +2779,7 @@
     "heightInches": 77,
     "archetype": "2-Way Wing",
     "overall": 83,
-    "weight": 0.3,
+    "weight": 0.25,
     "image": "/images/p074.webp",
     "stats": {
       "layup": 79,
@@ -3336,7 +3336,7 @@
     "heightInches": 76,
     "archetype": "Slashing Playmaker",
     "overall": 84,
-    "weight": 0.4,
+    "weight": 0.3,
     "image": "/images/p089.webp",
     "stats": {
       "layup": 85,
@@ -5818,7 +5818,7 @@
     "heightInches": 93,
     "archetype": "Paint Beast",
     "overall": 84,
-    "weight": 0.4,
+    "weight": 0.3,
     "image": "/images/p155.webp",
     "stats": {
       "layup": 70,
@@ -5967,7 +5967,7 @@
     "heightInches": 82,
     "archetype": "Lockdown",
     "overall": 82,
-    "weight": 0.4,
+    "weight": 0.3,
     "image": "/images/p159.webp",
     "stats": {
       "layup": 75,
@@ -6823,7 +6823,7 @@
     "heightInches": 84,
     "archetype": "Playmaking Titan",
     "overall": 83,
-    "weight": 0.3,
+    "weight": 0.25,
     "image": "/images/p182.webp",
     "stats": {
       "layup": 85,
@@ -7081,7 +7081,7 @@
     "heightInches": 76,
     "archetype": "Slasher",
     "overall": 82,
-    "weight": 0.5,
+    "weight": 0.3,
     "image": "/images/p189.webp",
     "stats": {
       "layup": 89,

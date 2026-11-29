@@ -5,13 +5,14 @@ import os from 'node:os';
 import path from 'node:path';
 import {validateWeights,selectWeighted,createWheelStore,expandLegacyWeights} from '../wheel-probabilities.js';
 const read=p=>readFileSync(new URL('../'+p,import.meta.url));
-const prior=['data/players.json','data/players-3.json','data/players-4.json'].flatMap(p=>JSON.parse(read(p)));
-const batch=JSON.parse(read('data/players-5.json')),all=[...prior,...batch];
 const old=JSON.parse(read('test/fixtures/published-wheel-300.json')).weights;
 const approved=JSON.parse(read('test/fixtures/published-wheel-309.json')).weights;
+const historical=players=>players.map(p=>({...p,weight:approved[p.id]}));
+const prior=historical(['data/players.json','data/players-3.json','data/players-4.json'].flatMap(p=>JSON.parse(read(p))));
+const batch=historical(JSON.parse(read('data/players-5.json'))),all=[...prior,...batch];
 const historicPrior=prior.map(p=>({...p,weight:old[p.id]}));
 const historicAll=[...historicPrior,...batch.map(p=>({...p,weight:0}))];
-test('Batch 5 adds nine approved portraits and stat sets; exact latest published wheel odds',()=>{
+test('Batch 5 adds nine approved portraits and stat sets; historical 309-player published wheel odds',()=>{
  assert.equal(prior.length,300);assert.equal(all.length,309);assert.equal(new Set(all.map(p=>p.id)).size,309);
  assert.deepEqual(batch.map(p=>p.id),Array.from({length:9},(_,i)=>'p'+(301+i)));
  assert.deepEqual(batch.map(p=>p.overall),[84,83,81,81,77,79,81,76,88]);

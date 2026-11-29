@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "overrides": {
+    "p313": {
+      "centerX": 0.48,
+      "top": 0.13,
+      "width": 0.277
+    },
+    "p310": {
+      "centerX": 0.52,
+      "top": 0,
+      "width": 0.6993
+    }
+  }
+}

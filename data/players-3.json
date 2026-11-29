@@ -377,7 +377,7 @@
     "heightInches": 84,
     "archetype": "Sharpshooting Paint Beast",
     "overall": 83,
-    "weight": 0.3,
+    "weight": 0.25,
     "image": "/images/p210.webp",
     "stats": {
       "layup": 80,
@@ -459,7 +459,7 @@
     "heightInches": 79,
     "archetype": "2-Way Playmaking Shot Creator",
     "overall": 84,
-    "weight": 0.4,
+    "weight": 0.28,
     "image": "/images/p212.webp",
     "stats": {
       "layup": 71,
@@ -1076,7 +1076,7 @@
     "heightInches": 85,
     "archetype": "Sharpshooting Paint Beast",
     "overall": 83,
-    "weight": 0.3,
+    "weight": 0.25,
     "image": "/images/p227.webp",
     "stats": {
       "layup": 80,
@@ -1238,7 +1238,7 @@
     "heightInches": 77,
     "archetype": "2-Way Sharpshooter",
     "overall": 83,
-    "weight": 0.5,
+    "weight": 0.45,
     "image": "/images/p231.webp",
     "stats": {
       "layup": 55,
@@ -2261,7 +2261,7 @@
     "heightInches": 81,
     "archetype": "Offensive Engine",
     "overall": 83,
-    "weight": 0.3,
+    "weight": 0.25,
     "image": "/images/p256.webp",
     "stats": {
       "layup": 85,
@@ -2548,7 +2548,7 @@
     "heightInches": 83,
     "archetype": "2-Way Slasher",
     "overall": 83,
-    "weight": 0.35,
+    "weight": 0.3,
     "image": "/images/p263.webp",
     "stats": {
       "layup": 85,
